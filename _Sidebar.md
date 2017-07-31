@@ -1,3 +1,9 @@
+CMR Development Guidelines
+
+* [Code Review](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
+
+---
+
 CMR Infrastructure: An Incomplete and Hopefully Reliable Guide 
 
 * [How to add a new environment variables](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
