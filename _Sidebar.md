@@ -1,6 +1,5 @@
 CMR Infrastructure: An Incomplete and Hopefully Reliable Guide 
 
-The Tales of   
-* [Add new env vars](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
-* [SSH into env](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
-* [Private S3 bucket](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
+* [How to add new environment variables](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
+* [How to SSH into an environment](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
+* [How to setup a private S3 bucket](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
