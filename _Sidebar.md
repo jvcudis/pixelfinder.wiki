@@ -1,5 +1,6 @@
 CMR Infrastructure
 
-SETUP
-  * [Environment Variables](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
-  * [Private S3 Bucket](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
+How to set
+  * [Add new env vars](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
+  * [Private S3 bucket](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
+  * [SSH into env](https://github.com/jvcudis/pixelfinder/wiki/Infrastructure)
